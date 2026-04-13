@@ -1,0 +1,35 @@
+ERROR:root:amount <= 0
+ERROR:root:amount <= 0
+ERROR:root:amount <= 0
+ERROR:root:'list' object has no attribute 'add'
+ERROR:root:'list' object has no attribute 'add'
+ERROR:root:amount <= 0
+ERROR:root:amount <= 0
+ERROR:root:amount <= 0
+ERROR:root:amount <= 0
+ERROR:root:amount <= 0
+ERROR:root:'CSVReader' object has no attribute 'read'
+ERROR:root:Дубликат id: 1
+ERROR:root:'CSVReader' object has no attribute 'read'
+ERROR:root:amount <= 0
+ERROR:root:'CSVReader' object has no attribute 'read'
+ERROR:root:amount <= 0
+ERROR:root:amount <= 0
+ERROR:root:amount <= 0
+ERROR:root:amount <= 0
+2026-03-28 14:39:55,200 - ERROR - amount <= 0
+2026-03-28 14:47:30,947 - ERROR - amount не число
+2026-03-28 14:50:03,130 - ERROR - category должна быть текстом
+2026-03-30 10:27:46,529 - ERROR - amount <= 0
+2026-03-30 10:28:22,428 - ERROR - Ошибка JSON: data/test.json
+2026-03-30 10:28:54,651 - ERROR - amount не число
+2026-03-30 10:29:18,516 - ERROR - amount <= 0
+2026-03-30 10:29:33,830 - ERROR - amount <= 0
+2026-03-30 10:30:06,424 - ERROR - amount <= 0
+2026-03-30 10:37:26,276 - ERROR - amount <= 0
+2026-03-30 10:41:13,466 - ERROR - amount <= 0
+2026-03-30 10:41:47,029 - ERROR - amount <= 0
+2026-03-30 10:42:46,308 - ERROR - category должна быть текстом
+2026-03-30 10:42:46,310 - ERROR - amount <= 0
+2026-03-30 10:49:30,259 - ERROR - category должна быть текстом
+2026-03-30 10:49:30,261 - ERROR - Ошибка JSON: data/test.json
